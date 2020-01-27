@@ -23,5 +23,4 @@ git rm
 Komennolla git mv voidaan siirtää tai uudelleennimetä tiedostoja repositovenäläinen.
 
 
-
-Kesken: Luo oma etätietovarasto ja työnnä sinne muutoksesi
+![08](http://www.petrikorhonen.fi/wp-content/uploads/2020/01/08-1024x697.png)
